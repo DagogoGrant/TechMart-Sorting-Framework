@@ -1,0 +1,21 @@
+========================================
+TECHMART SEARCH PERFORMANCE ANALYSIS
+========================================
+
+SEQUENTIAL SEARCH:
+Best Case: 368789 ns
+Average Case: 4600062 ns
+Worst Case: 1767938 ns
+
+BINARY SEARCH:
+Best Case: 12088 ns
+Average Case: 2401 ns
+Worst Case: 1084 ns
+
+IMPROVEMENT: ~1915x faster
+
+========================================
+HYBRID NAME SEARCH:
+Average search time: 0.0004 ms
+Average insert time: 3.3491 ms
+========================================
