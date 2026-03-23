@@ -1,0 +1,16 @@
+src/com/techmart/test/SearchTests.java
+src/com/techmart/util/DataGenerator.java
+src/com/techmart/search/HybridSearch.java
+src/com/techmart/search/NameSearch.java
+src/com/techmart/search/SequentialSearch.java
+src/com/techmart/search/BinarySearch.java
+src/com/techmart/model/Product.java
+src/com/techmart/sorting/InsertionSort.java
+src/com/techmart/sorting/QuickSort.java
+src/com/techmart/sorting/Timsort.java
+src/com/techmart/sorting/SortTests.java
+src/com/techmart/sorting/ParallelMergeSort.java
+src/com/techmart/sorting/SortStats.java
+src/com/techmart/sorting/MergeSort.java
+src/com/techmart/sorting/Benchmark.java
+src/com/techmart/main/Main.java
